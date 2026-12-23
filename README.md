@@ -184,6 +184,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[Notion AI](https://www.notion.com/product/ai)**: AI-powered workspace for notes, docs, wikis, and databases.
 - **[Obsidian](https://obsidian.md/)**: Local-first knowledge base of linked notes with AI plugins.
 - **[Otter.ai](https://otter.ai/)**: Records, transcribes, and summarizes meetings with action items.
+- **[Pagora](https://trypagora.com/)**: Converts PDFs, Word docs, spreadsheets, notes, and rough PPTX decks into structured slide decks for live browser presenting or editable PowerPoint export.
 - **[QuestionPunk](https://www.questionpunk.com/)**: Surveys and AI-moderated voice and chat interviews that ask follow-up questions.
 - **[Reclaim.ai](https://reclaim.ai/)**: AI scheduling that optimizes your calendar around tasks.
 - **[SaneBox](https://www.sanebox.com/)**: AI email filtering that prioritizes your inbox automatically.
